@@ -13,7 +13,7 @@ Le système assure l’acquisition des paramètres de l’aquarium, la commande 
 
 ## Fonctionnalités principales
 
-* mesure de la température, du pH et du TDS ;
+* mesure de la température, du pH, de la luminosité, du niveau d'eau et du TDS.
 * surveillance du niveau d’eau et de la luminosité ;
 * commande du chauffage, de la filtration, de l’oxygénation et de l’éclairage ;
 * distribution automatique de nourriture ;
