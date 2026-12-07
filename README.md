@@ -209,9 +209,9 @@ L’interface doit être configurée avec les paramètres du projet Firebase ava
 ## Auteur
 
 **Nom :** Ayoub AAFFAN
-**Formation :** Master en Ingénierie Informatique et Systèmes Embarqués
-**Établissement :** Centre d'excellence d'Agadir
-**Année universitaire :** 2025/2026
+**Formation :** Master en Ingénierie Informatique et Systèmes Embarqués.
+**Établissement :** Centre d'excellence d'Agadir.
+**Année universitaire :** 2025/2026.
 
 ## Licence
 
